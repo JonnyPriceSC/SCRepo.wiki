@@ -14,11 +14,12 @@
 - cd to the app and run the following commands:
 
 1. npm install
-2. npm run start
-3. cd to e2e run npm install
-4. cd ..
-5. npm run start
-6. npm run cy:open 
+2. cd to e2e run npm install
+3. cd ..
+4. npm run start (this should open your browser to localhost:3000)
+
+Open a new terminal window and cd to e2e then run
+5. npm run cy:open 
 
 
 # Notes: there is a tsconfig.json file in the e2e directory
