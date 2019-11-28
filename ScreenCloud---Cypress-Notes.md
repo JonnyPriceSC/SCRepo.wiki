@@ -25,6 +25,8 @@ To:
 "types": ["cypress", "node", "@testing-library/cypress"],
 
 
+APP.TS - is where all the tests are
+
 
 
 
