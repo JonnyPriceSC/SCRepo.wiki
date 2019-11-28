@@ -21,7 +21,7 @@
 - npm run cy:open 
 
 
-NOTE: there is always a tsconfig.json file in the e2e directory
+# Notes: there is a tsconfig.json file in the e2e directory
 The following line needs updated in the
 
 **From:**
@@ -31,7 +31,7 @@ The following line needs updated in the
 "types": ["cypress", "node", "@testing-library/cypress"]
 
 
-APP.TS - is where all the tests are
+APP.TS - is the tests that are written
 
 
 
