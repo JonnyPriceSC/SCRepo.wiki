@@ -25,8 +25,7 @@ Open a new terminal window and cd to e2e then run
 
 ## Notes: 
 
-There is a tsconfig.json file in the e2e directory
-The following line needs updated in the
+There is a tsconfig.json file in the e2e directory, the following line needs updated in the
 
 **From:**
 "types": ["cypress", "node", "../cypress-testing-library/typings"]
