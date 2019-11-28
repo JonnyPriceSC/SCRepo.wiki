@@ -24,10 +24,10 @@
 NOTE: there is always a tsconfig.json file in the e2e directory
 The following line needs updated in the
 
-From:
+**From:**
 "types": ["cypress", "node", "../cypress-testing-library/typings"]
 
-To:
+**To:**
 "types": ["cypress", "node", "@testing-library/cypress"]
 
 
