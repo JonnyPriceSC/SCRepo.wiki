@@ -11,12 +11,16 @@
 
 - Open GitHub Desktop
 - Open the repo in Visual Studio Code - Repository > Open in Visual Studio Code
-- cd to the app
-- run npm install
+- cd to the app and run the following commands:
+
+- npm install
+- npm run start
 - cd to e2e run npm install
 - cd ..
 - npm run start
 - npm run cy:open 
+
+
 NOTE: there is always a tsconfig.json file in the e2e directory
 The following line needs updated in the
 From:
