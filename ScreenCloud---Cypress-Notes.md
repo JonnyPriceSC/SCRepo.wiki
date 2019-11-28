@@ -19,6 +19,7 @@
 4. npm run start (this should open your browser to localhost:3000)
 
 Open a new terminal window and cd to e2e then run
+
 5. npm run cy:open 
 
 
