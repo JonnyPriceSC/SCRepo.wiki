@@ -4,6 +4,7 @@
 - Node
 - VSCode
 - NPM account with access to the Repo
+- ZSH as default shell (oh-my-zsh)
 
 [Can add notes here how to get setup]
 
