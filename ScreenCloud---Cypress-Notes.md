@@ -13,12 +13,12 @@
 - Open the repo in Visual Studio Code - Repository > Open in Visual Studio Code
 - cd to the app and run the following commands:
 
- - npm install
- - npm run start
- - cd to e2e run npm install
- - cd ..
- - npm run start
- - npm run cy:open 
+1. npm install
+2. npm run start
+3. cd to e2e run npm install
+4. cd ..
+5. npm run start
+6. npm run cy:open 
 
 
 # Notes: there is a tsconfig.json file in the e2e directory
