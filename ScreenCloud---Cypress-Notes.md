@@ -25,9 +25,10 @@ NOTE: there is always a tsconfig.json file in the e2e directory
 The following line needs updated in the
 
 From:
-"types": ["cypress", "node", "../cypress-testing-library/typings"],
+"types": ["cypress", "node", "../cypress-testing-library/typings"]
+
 To:
-"types": ["cypress", "node", "@testing-library/cypress"],
+"types": ["cypress", "node", "@testing-library/cypress"]
 
 
 APP.TS - is where all the tests are
