@@ -15,6 +15,9 @@
 - cd to the app and run the following commands:
 
 1. npm install
+
+Steps 2-4 can now be skipped if you have yarn setup
+
 2. cd e2e
 3. npm install
 4. cd ..
